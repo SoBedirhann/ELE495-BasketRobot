@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Robot, ESP32 Access Point IP'si üzerinden ws:// (şifresiz) WebSocket kullanır.
+  Android 9+ varsayılan olarak şifresiz (cleartext) trafiği engeller; aşağıdaki
+  yapılandırma yalnızca yerel ağ / ESP32 adreslerine izin verir.
+-->
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">192.168.4.1</domain>
+        <domain includeSubdomains="true">192.168.0.0</domain>
+        <domain includeSubdomains="true">localhost</domain>
+        <domain includeSubdomains="true">10.0.2.2</domain>
+    </domain-config>
+</network-security-config>

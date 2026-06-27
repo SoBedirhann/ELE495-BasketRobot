@@ -1,0 +1,25 @@
+# Arduino build artifacts
+*.bin
+*.hex
+*.elf
+build/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Expo
+.expo/
+.expo-shared/
+dist/
+
+# Misc
+*.log
